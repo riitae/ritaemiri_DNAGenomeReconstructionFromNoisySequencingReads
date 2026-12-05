@@ -7,3 +7,5 @@ Stage 1: I wrote a simulator that makes test DNA with known mutations and noisy 
 Stage 2: I removed duplicate reads and used a minimizer index to find read pairs that may overlap, without comparing all pairs.
 
 Stage 3: I checked each candidate pair with a banded edit distance alignment, so overlaps with sequencing errors are still found.
+
+Stage 4: I built the overlap graph and made it simpler by removing shortcut edges, weak edges, tips and bubbles.
