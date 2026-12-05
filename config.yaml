@@ -1,0 +1,15 @@
+# Settings used by the program
+k: 15                     # k-mer size
+w: 10                     # minimizer window size
+minimizer_filter: 0.0002  # ignore the most frequent minimizers (repeats)
+min_shared: 3             # shared minimizers needed for a candidate pair
+min_overlap: 50           # shortest overlap we accept (bases)
+max_error_rate: 0.15      # most errors allowed in an overlap (15%)
+band: 30                  # band width for the alignment
+min_contig_length: 300    # shorter contigs are dropped
+greedy_ratio: 1.5         # best edge must be 1.5x better than the second one
+repeat_degree_factor: 2.2 # reads with too many overlaps are treated as repeats (0 = off)
+min_variant_freq: 0.6     # at least 60% of reads must agree with a mutation
+min_variant_cov: 3        # at least 3 reads must cover a mutation
+threads: 4
+seed: 42
