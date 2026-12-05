@@ -13,3 +13,7 @@ Stage 4: I built the overlap graph and made it simpler by removing shortcut edge
 Stage 5: I walked through the graph to build the contigs and stopped at repeats, so no wrong pieces were joined.
 
 Stage 6: I fixed the sequencing errors with a quality-weighted vote of all reads and found the mutations by comparing with the reference.
+
+Stage 7: I joined all steps into one command that also measures the time and memory of each step and writes a report.
+
+Stage 8: I compared the results with the true genome and the true mutations to measure accuracy, edit distance, precision and recall.
