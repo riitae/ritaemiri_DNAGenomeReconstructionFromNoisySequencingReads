@@ -19,3 +19,6 @@ Stage 7: I joined all steps into one command that also measures the time and mem
 Stage 8: I compared the results with the true genome and the true mutations to measure accuracy, edit distance, precision and recall.
 
 Stage 9: I ran the program on bigger and bigger data and with different settings, and saved tables and plots of time, memory and accuracy.
+
+
+Stage 10: I wrote the README, the check of every project requirement with its evidence, and the time and memory complexity of every algorithm.
