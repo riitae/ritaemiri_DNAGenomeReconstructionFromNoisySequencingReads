@@ -9,3 +9,5 @@ Stage 2: I removed duplicate reads and used a minimizer index to find read pairs
 Stage 3: I checked each candidate pair with a banded edit distance alignment, so overlaps with sequencing errors are still found.
 
 Stage 4: I built the overlap graph and made it simpler by removing shortcut edges, weak edges, tips and bubbles.
+
+Stage 5: I walked through the graph to build the contigs and stopped at repeats, so no wrong pieces were joined.
