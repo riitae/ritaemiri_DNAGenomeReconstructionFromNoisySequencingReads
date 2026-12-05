@@ -11,3 +11,5 @@ Stage 3: I checked each candidate pair with a banded edit distance alignment, so
 Stage 4: I built the overlap graph and made it simpler by removing shortcut edges, weak edges, tips and bubbles.
 
 Stage 5: I walked through the graph to build the contigs and stopped at repeats, so no wrong pieces were joined.
+
+Stage 6: I fixed the sequencing errors with a quality-weighted vote of all reads and found the mutations by comparing with the reference.
